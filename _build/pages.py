@@ -299,7 +299,7 @@ def compare():
                     ("Einrichtung durch uns", "Ja, für jeden Kunden", "Onboarding im Enterprise-Tarif"),
                     ("Kanäle", "WhatsApp und Instagram", "Instagram, WhatsApp, LinkedIn, Messenger, TikTok (nur Beiträge)"),
                     ("Sprachen der Website", "Deutsch und Englisch", "Viele Sprachen"),
-                    ("Preis", "Folgt in Kürze", "Kostenlos zum Start, dann 19 US-Dollar pro verbundenem Konto im Monat plus Nutzung")]
+                    ("Preis", "499 € pro Monat plus einmalig 1.500 € Einrichtung durch uns (zzgl. USt.)", "Kostenlos zum Start, dann 19 US-Dollar pro verbundenem Konto im Monat plus Nutzung")]
             body = ('<p class="kicker">Vergleich</p><h1>Auftragspilot oder Spaces?</h1>'
                     '<p class="lead">Beide verbinden deinen KI-Agenten mit deinen Kundengesprächen. Der Unterschied liegt darin, wie WhatsApp angebunden ist und was schon eingebaut ist.</p>'
                     '<p class="meta">Stand: 24.11.2026. Angaben zu Spaces laut spacesos.com.</p>'
@@ -329,7 +329,7 @@ def compare():
                     ("Done-for-you setup", "Yes, for every customer", "Onboarding on the Enterprise plan"),
                     ("Channels", "WhatsApp and Instagram", "Instagram, WhatsApp, LinkedIn, Messenger, TikTok (posts only)"),
                     ("Website languages", "German and English", "Many languages"),
-                    ("Price", "Coming soon", "Free to start, then 19 US dollars per connected account per month plus usage")]
+                    ("Price", "€499 per month plus a one-time €1,500 setup done by us (plus VAT)", "Free to start, then 19 US dollars per connected account per month plus usage")]
             body = ('<p class="kicker">Compare</p><h1>Auftragspilot or Spaces?</h1>'
                     '<p class="lead">Both connect your AI agent to your customer conversations. The difference is how WhatsApp is connected and what is already built in.</p>'
                     '<p class="meta">As of 24 Nov 2026. Information on Spaces according to spacesos.com.</p>'

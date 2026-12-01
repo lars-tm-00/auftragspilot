@@ -5,7 +5,7 @@ import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://larsomatic.org/auftragspilot/"
-APP = "https://auftragspilot-crm.vercel.app"
+APP = "https://app.larsomatic.org"
 MCP = APP + "/api/mcp"
 MCP_START = APP + "/api/mcp/start"
 CALL = "https://cal.com/lars-timmermann-n7d0gl/auftragspilot-demo-gespraech"
