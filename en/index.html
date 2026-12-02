@@ -663,6 +663,11 @@
         gap: clamp(2rem, 6vw, 7rem);
         align-items: start;
       }
+      /* photo as tall as the text next to it (desktop); contain:size keeps the image from setting the row height */
+      @media (min-width: 861px) {
+        .person { align-items: stretch; }
+        .person img.photo { height: 100%; contain: size; aspect-ratio: auto; object-position: center 20%; }
+      }
       .person img.photo {
         width: 100%;
         max-width: 22rem;
@@ -1676,7 +1681,7 @@
               Built on tools you already know.
             </h2>
             <p class="sc-body">
-              No black box. We work in the platforms you already use, and you
+              No black box. I work in the platforms you already use, and you
               stay in full control.
             </p>
           </div>
@@ -1788,7 +1793,7 @@
           <div class="sc-stack" data-sc-in data-sc-stagger="70" style="margin-bottom: var(--sc-7)">
             <p class="sc-label kicker">AI agents</p>
             <h2 class="sc-display sc-display--md">Two ways to your WhatsApp assistant.</h2>
-            <p class="sc-body">Already using Claude, ChatGPT, Muse or Grokbot? Then connect your agent yourself in two minutes. Never worked with AI? Then we set everything up for you. Either way every enquiry gets an answer in seconds.</p>
+            <p class="sc-body">Already using Claude, ChatGPT, Muse or Grokbot? Then connect your agent yourself in two minutes. Never worked with AI? Then we set everything up for you. Either way every inquiry gets an answer in seconds.</p>
           </div>
           <div data-sc-in style="display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))">
             <div style="background:var(--sc-surface);border:1px solid var(--sc-line, rgba(127,127,127,.25));border-radius:16px;padding:1.5rem;display:grid;gap:.8rem;align-content:start">
@@ -1802,7 +1807,6 @@
               <p class="sc-label">Way 2 · Done for you</p>
               <h3 style="margin:0">No time, or never worked with AI?</h3>
               <p class="sc-body" style="margin:0">We set up everything: number, calendar, texts, questions and follow-ups. You get a finished assistant that answers in your name. One short call is enough.</p>
-              <p class="sc-body" style="margin:0"><b>€499 per month</b> plus a one-time €1,500 setup fee. Cancel any month, prices plus VAT.</p>
               <div style="display:flex;gap:.5rem;flex-wrap:wrap"><a class="btn" href="https://cal.com/lars-timmermann-n7d0gl/auftragspilot-demo-gespraech">Book a free call</a><a class="btn btn--ghost" href="https://app.larsomatic.org/a/demo/larsomatic-demo?lang=en">Try the demo</a></div>
             </div>
             <div style="background:var(--sc-surface);border:1px solid var(--sc-line, rgba(127,127,127,.25));border-radius:16px;padding:1.5rem;display:grid;gap:.8rem;align-content:start">
@@ -1887,8 +1891,8 @@
             <p class="fineprint">30 min · Free · No obligation.</p>
             <div class="contact">
               <span>+49 156 7977 1598</span>
-              <a href="mailto:lars.timmermann.ai@gmail.com"
-                >lars.timmermann.ai@gmail.com</a
+              <a href="mailto:lt@larsomatic.org"
+                >lt@larsomatic.org</a
               >
               <a
                 href="https://www.linkedin.com/in/lars-timmermann-428841194/"
@@ -1902,8 +1906,7 @@
             <span><a href="agents/">AI agents</a> &middot; <a href="use-cases/">Use cases</a> &middot; <a href="industries/">Industries</a> &middot; <a href="compare/">Compare</a> &middot; <a href="blog/">Blog</a> &middot; <a href="security/">Security</a> &middot; <a href="limits/">Limits</a> &middot; <a href="changelog/">Changelog</a> &middot; <a href="privacy/">Privacy</a> &middot; <a href="../impressum/">Legal notice</a> &middot; <a href="https://app.larsomatic.org/a/login">Log in (app)</a> &middot; <a href="https://app.larsomatic.org/a/start">Create account</a></span>
             <span>Auftragspilot. From lead to job.</span>
             <span
-              >© <span id="year">2026</span>Auftragspilot. A product by Lars
-              Timmermann, Germany.</span
+              >© <span id="year">2026</span> Auftragspilot. A product of Larsomatic OÜ.</span
             >
           </footer>
         </div>

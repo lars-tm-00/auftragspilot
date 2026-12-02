@@ -232,8 +232,8 @@ def use_cases():
                f'<a href="../agents/">How to connect your agent →</a>' if i == len(CASES) - 1 else f'<a href="{demo}">{"Demo testen →" if d else "Try the demo →"}</a>')
             + "</div>" for i, (tde, ten, xde, xen) in enumerate(CASES))
         body = (f'<p class="kicker">{"Anwendungsfälle" if d else "Use cases"}</p>'
-                f'<h1>{"Von der Anfrage zum Auftrag, ohne dass jemand am Handy sitzt." if d else "From enquiry to job, without anyone glued to the phone."}</h1>'
-                f'<p class="lead">{"Jede Anfrage, die wartet, wird kälter. Diese Abläufe laufen heute schon bei Betrieben mit Auftragspilot. Teste jeden davon selbst auf WhatsApp." if d else "Every enquiry that waits gets colder. These flows already run for businesses using Auftragspilot. Try each one yourself on WhatsApp."}</p>'
+                f'<h1>{"Von der Anfrage zum Auftrag, ohne dass jemand am Handy sitzt." if d else "From inquiry to job, without anyone glued to the phone."}</h1>'
+                f'<p class="lead">{"Jede Anfrage, die wartet, wird kälter. Diese Abläufe laufen heute schon bei Betrieben mit Auftragspilot. Teste jeden davon selbst auf WhatsApp." if d else "Every inquiry that waits gets colder. These flows already run for businesses using Auftragspilot. Try each one yourself on WhatsApp."}</p>'
                 f'<div class="grid">{cards}</div>'
                 + (f'<p class="note">Nach Branche sortiert: <a href="../branchen/">Branchen</a></p>' if d else '<p class="note">Sorted by industry: <a href="../industries/">Industries</a></p>')
                 + cta(lang))
@@ -274,7 +274,7 @@ def industries():
             + (f'<a href="{demo}">{"Demo testen →" if d else "Try the demo →"}</a>' if has else "") + "</div>"
             for nde, nen, xde, xen, has in IND)
         body = (f'<p class="kicker">{"Branchen" if d else "Industries"}</p>'
-                f'<h1>{"Überall, wo eine Anfrage erst beraten werden muss." if d else "Wherever an enquiry needs advice first."}</h1>'
+                f'<h1>{"Überall, wo eine Anfrage erst beraten werden muss." if d else "Wherever an inquiry needs advice first."}</h1>'
                 f'<p class="lead">{"Für jede dieser Branchen gibt es fertige Vorlagen mit passenden Fragen, Texten und Nachfassen. Die meisten kannst du sofort als Demo auf WhatsApp testen." if d else "Every one of these industries has ready templates with fitting questions, texts and follow-ups. Most of them you can test right away as a demo on WhatsApp."}</p>'
                 f'<div class="grid">{cards}</div>' + cta(lang))
         page(lang, "branchen/" if d else "en/industries/", "en/industries/" if d else "branchen/", "Branchen" if d else "Industries",
@@ -299,7 +299,7 @@ def compare():
                     ("Einrichtung durch uns", "Ja, für jeden Kunden", "Onboarding im Enterprise-Tarif"),
                     ("Kanäle", "WhatsApp und Instagram", "Instagram, WhatsApp, LinkedIn, Messenger, TikTok (nur Beiträge)"),
                     ("Sprachen der Website", "Deutsch und Englisch", "Viele Sprachen"),
-                    ("Preis", "499 € pro Monat plus einmalig 1.500 € Einrichtung durch uns (zzgl. USt.)", "Kostenlos zum Start, dann 19 US-Dollar pro verbundenem Konto im Monat plus Nutzung")]
+                    ("Preis", "Auf Anfrage, je nach Umfang", "Kostenlos zum Start, dann 19 US-Dollar pro verbundenem Konto im Monat plus Nutzung")]
             body = ('<p class="kicker">Vergleich</p><h1>Auftragspilot oder Spaces?</h1>'
                     '<p class="lead">Beide verbinden deinen KI-Agenten mit deinen Kundengesprächen. Der Unterschied liegt darin, wie WhatsApp angebunden ist und was schon eingebaut ist.</p>'
                     '<p class="meta">Stand: 24.11.2026. Angaben zu Spaces laut spacesos.com.</p>'
@@ -329,7 +329,7 @@ def compare():
                     ("Done-for-you setup", "Yes, for every customer", "Onboarding on the Enterprise plan"),
                     ("Channels", "WhatsApp and Instagram", "Instagram, WhatsApp, LinkedIn, Messenger, TikTok (posts only)"),
                     ("Website languages", "German and English", "Many languages"),
-                    ("Price", "€499 per month plus a one-time €1,500 setup done by us (plus VAT)", "Free to start, then 19 US dollars per connected account per month plus usage")]
+                    ("Price", "On request, depending on scope", "Free to start, then 19 US dollars per connected account per month plus usage")]
             body = ('<p class="kicker">Compare</p><h1>Auftragspilot or Spaces?</h1>'
                     '<p class="lead">Both connect your AI agent to your customer conversations. The difference is how WhatsApp is connected and what is already built in.</p>'
                     '<p class="meta">As of 24 Nov 2026. Information on Spaces according to spacesos.com.</p>'

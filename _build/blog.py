@@ -40,9 +40,9 @@ POSTS = [
 <p>Auftragspilot achtet dabei auf die Regeln von WhatsApp: Einwilligung, 24-Stunden-Fenster, Abmeldungen. Dein Agent bekommt bei jedem Stopp einen klaren Fehlercode statt einer gesperrten Nummer. Details stehen auf der Seite <a href="../../limits/">Limits</a>.</p>
 <h2>Keine Zeit oder noch nie mit KI gearbeitet?</h2>
 <p>Dann übernehmen wir das. Wir richten Nummer, Kalender, Texte und Agent für dich ein, du bekommst einen fertigen Assistenten, der in deinem Namen antwortet.</p>""",
-        en=f"""<p class="lead">Your AI agent writes your e-mails, summarises meetings and builds spreadsheets. But when a WhatsApp enquiry comes in at 10:14 pm, it doesn't see it.</p>
+        en=f"""<p class="lead">Your AI agent writes your e-mails, summarises meetings and builds spreadsheets. But when a WhatsApp inquiry comes in at 10:14 pm, it doesn't see it.</p>
 <h2>The problem: your agent is cut off from your customers</h2>
-<p>Most businesses use an AI agent today: Claude, ChatGPT, Muse or Grokbot. Customer enquiries land somewhere else, on WhatsApp, in Instagram messages, in forms. In between sits a person who copies, checks and writes back. Usually the next morning.</p>
+<p>Most businesses use an AI agent today: Claude, ChatGPT, Muse or Grokbot. Customer inquiries land somewhere else, on WhatsApp, in Instagram messages, in forms. In between sits a person who copies, checks and writes back. Usually the next morning.</p>
 <h2>What it costs</h2>
 <p>Every hour of waiting makes a lead colder. In the well-known study by <a href="{HBR}">Oldroyd and colleagues (Harvard Business Review, 2011)</a>, firms that responded within an hour were seven times as likely to have a qualifying conversation as firms that responded an hour later. Those that waited 24 hours or longer were more than 60 times behind. Your agent could answer in seconds. It just isn't allowed to.</p>
 <h2>The fix: one sentence, the agent does the rest</h2>
@@ -62,7 +62,7 @@ POSTS = [
         de_title="Offizielle WhatsApp Business API vs. WhatsApp-Web-Automatisierung: warum das für Leads wichtig ist",
         en_title="Official WhatsApp Business API vs. WhatsApp Web automation: why it matters for leads",
         de_desc="QR-Code-Tools sind schnell eingerichtet, dürfen aber neue Leads kaum anschreiben. Was der Unterschied für deine Anfragen bedeutet.",
-        en_desc="QR code tools are quick to set up but can barely message new leads. What the difference means for your enquiries.",
+        en_desc="QR code tools are quick to set up but can barely message new leads. What the difference means for your inquiries.",
         de=f"""<p class="lead">Du verbindest dein WhatsApp per QR-Code mit einem Tool, und zehn Minuten später antwortet eine KI. Klingt perfekt. Bis der erste Lead aus deiner Anzeige kommt und das Tool ihm nicht schreiben darf.</p>
 <h2>Zwei Wege, WhatsApp zu automatisieren</h2>
 <p><b>WhatsApp Web per QR-Code:</b> Das Tool meldet sich an deinem Handy an wie WhatsApp Web am Computer. Keine Freigabe durch Meta, sofort startklar. Aber es ist nicht die offizielle Schnittstelle.</p>
@@ -70,11 +70,11 @@ POSTS = [
 <h2>Warum das bei Leads den Unterschied macht</h2>
 <p>Leads aus Anzeigen und Formularen haben dir noch nie geschrieben. Über WhatsApp Web darfst du sie meist gar nicht anschreiben, oder nur sehr wenige pro Tag. Einer der bekannten Anbieter erlaubt zum Beispiel 10 neue WhatsApp-Chats pro Tag, und nur mit Leuten, die vorher geschrieben oder zugestimmt haben (Stand 24.11.2026, laut Anbieter-Website). Wenn deine Kampagne 40 Leads am Tag bringt, warten 30 davon bis morgen.</p>
 <p>Und Warten kostet: In der Studie von <a href="{HBR}">Oldroyd und Kollegen (Harvard Business Review, 2011)</a> brauchten Unternehmen im Schnitt 42 Stunden für die erste Antwort, 23 % antworteten gar nicht. Wer innerhalb einer Stunde reagierte, hatte eine siebenmal höhere Chance auf ein qualifizierendes Gespräch.</p>
-<h2>Was die offizielle Platform möglich macht</h2>
+<h2>Was die offizielle Plattform möglich macht</h2>
 <ul><li><b>Vorlagen an neue Kontakte:</b> Jeder Lead mit Einwilligung bekommt sofort eine WhatsApp, auch nachts.</li>
 <li><b>Limits, die mitwachsen:</b> Neue Nummern starten niedrig, mit guter Qualität steigt das Tageslimit von Meta.</li>
 <li><b>Kein Sperr-Risiko durch inoffizielle Automatisierung:</b> Du nutzt genau den Weg, den Meta für Unternehmen vorsieht.</li></ul>
-<p>Ehrlicherweise: Die offizielle Platform kostet pro Vorlage eine Gebühr von Meta, je nach Land und Kategorie, und braucht eine einmalige Einrichtung. Für Antworten auf Nachrichten, die Kunden selbst schicken, reicht oft auch ein einfacheres Tool.</p>
+<p>Ehrlicherweise: Die offizielle Plattform kostet pro Vorlage eine Gebühr von Meta, je nach Land und Kategorie, und braucht eine einmalige Einrichtung. Für Antworten auf Nachrichten, die Kunden selbst schicken, reicht oft auch ein einfacheres Tool.</p>
 <h2>So machen wir es bei Auftragspilot</h2>
 <p>Auftragspilot läuft ausschließlich über die offizielle WhatsApp Business Platform. Du verbindest deine Nummer mit einem Klick über Facebook. Ab dann bekommt jeder Lead aus deiner Anzeige in Sekunden eine Vorlage mit seinem Namen, die eingebaute KI qualifiziert ihn und bucht den Termin. Oder dein eigener KI-Agent übernimmt das. Den ganzen Vergleich findest du auf der Seite <a href="../../vergleich/">Vergleich</a>.</p>""",
         en=f"""<p class="lead">You link your WhatsApp to a tool with a QR code, and ten minutes later an AI is answering. Sounds perfect. Until the first lead from your ad arrives and the tool isn't allowed to message them.</p>
@@ -114,13 +114,13 @@ POSTS = [
 <p>Der beste Beweis ist, es zu erleben: Trag auf der Demo-Seite deine Nummer ein, wähl deine Branche und schau, wie schnell die erste WhatsApp kommt. Danach kannst du deinen eigenen KI-Agenten verbinden oder alles von uns einrichten lassen.</p>""",
         en=f"""<p class="lead">Friday, 7:40 pm. Someone fills in your form and asks for a quote. You see it on Monday. They signed with a competitor on Saturday.</p>
 <h2>The problem isn't the number of leads</h2>
-<p>Many businesses spend thousands on ads and get enough enquiries. They get lost afterwards: the enquiry lands in an inbox, someone calls back when there's time and reaches nobody. Evenings, weekends and holidays, nobody answers at all.</p>
+<p>Many businesses spend thousands on ads and get enough inquiries. They get lost afterwards: the inquiry lands in an inbox, someone calls back when there's time and reaches nobody. Evenings, weekends and holidays, nobody answers at all.</p>
 <h2>What waiting really costs</h2>
 <p>The study by <a href="{HBR}">Oldroyd, McElheran and Elkington (Harvard Business Review, 2011)</a> measured the response times of 2,241 US companies. On average the first reply took 42 hours, and 23% never replied. A sub-study with 1.25 million leads showed: firms that responded within an hour were seven times as likely to have a qualifying conversation as firms that responded an hour later. Compared with waiting 24 hours, the factor was over 60.</p>
-<p>Do the maths for your business: if just ten out of 100 enquiries a month are lost to slow replies, how much revenue is that at your average job value?</p>
+<p>Do the maths for your business: if just ten out of 100 inquiries a month are lost to slow replies, how much revenue is that at your average job value?</p>
 <h2>The fix: answer before the lead clicks away</h2>
-<p>No person can answer every enquiry within a minute, especially not at night. An assistant on WhatsApp can. At Auftragspilot it works like this:</p>
-<ol><li>The enquiry comes from the ad, the form or WhatsApp.</li>
+<p>No person can answer every inquiry within a minute, especially not at night. An assistant on WhatsApp can. At Auftragspilot it works like this:</p>
+<ol><li>The inquiry comes from the ad, the form or WhatsApp.</li>
 <li>Seconds later the lead gets a personal WhatsApp with their name.</li>
 <li>Two or three questions check whether they fit: need, timing, budget.</li>
 <li>The AI offers genuinely free slots from your calendar and books directly.</li>
@@ -144,6 +144,6 @@ def build():
                     f'{p["de"] if d else p["en"]}</article>{offer(lang)}')
             page(lang, f"{base}{slug}/", f"{alt_base}{alt_slug}/", title, desc, body, current=base)
         body = (f'<p class="kicker">Blog</p><h1>{"Schneller vom Lead zum Auftrag." if d else "Faster from lead to job."}</h1>'
-                f'<p class="lead">{"Wie Betriebe ihre Anfragen in Sekunden beantworten, mit eigenem KI-Agenten oder fertig eingerichtet." if d else "How businesses answer their enquiries in seconds, with their own AI agent or fully set up for them."}</p>'
+                f'<p class="lead">{"Wie Betriebe ihre Anfragen in Sekunden beantworten, mit eigenem KI-Agenten oder fertig eingerichtet." if d else "How businesses answer their inquiries in seconds, with their own AI agent or fully set up for them."}</p>'
                 f'<div class="grid">{cards}</div>')
         page(lang, base, alt_base, "Blog", "Artikel über schnelle Lead-Antworten, WhatsApp und KI-Agenten." if d else "Articles on fast lead response, WhatsApp and AI agents.", body, wide=True, current=base)
